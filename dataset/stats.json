@@ -1,0 +1,76 @@
+{
+  "image_size": 224,
+  "target_per_class": 1000,
+  "classes": {
+    "Bangus": {
+      "target": 1000,
+      "real_images": 999,
+      "inat_images": 487,
+      "augmented_images": 1,
+      "written": 1000
+    },
+    "Dalagang bukid": {
+      "target": 1000,
+      "real_images": 970,
+      "inat_images": 791,
+      "augmented_images": 30,
+      "written": 1000
+    },
+    "Budboron": {
+      "target": 1000,
+      "real_images": 96,
+      "inat_images": 32,
+      "augmented_images": 904,
+      "written": 1000
+    },
+    "Pakol": {
+      "target": 1000,
+      "real_images": 693,
+      "inat_images": 633,
+      "augmented_images": 307,
+      "written": 1000
+    },
+    "Tulay": {
+      "target": 1000,
+      "real_images": 361,
+      "inat_images": 323,
+      "augmented_images": 639,
+      "written": 1000
+    },
+    "Bilong-bilong": {
+      "target": 1000,
+      "real_images": 169,
+      "inat_images": 108,
+      "augmented_images": 831,
+      "written": 1000
+    },
+    "Barilis": {
+      "target": 1000,
+      "real_images": 1000,
+      "inat_images": 873,
+      "augmented_images": 0,
+      "written": 1000
+    },
+    "Tulingan": {
+      "target": 1000,
+      "real_images": 732,
+      "inat_images": 593,
+      "augmented_images": 268,
+      "written": 1000
+    },
+    "Hiwas": {
+      "target": 1000,
+      "real_images": 264,
+      "inat_images": 107,
+      "augmented_images": 736,
+      "written": 1000
+    },
+    "Tilapia": {
+      "target": 1000,
+      "real_images": 1000,
+      "inat_images": 311,
+      "augmented_images": 0,
+      "written": 1000
+    }
+  }
+}
